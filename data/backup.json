@@ -4631,7 +4631,7 @@
       "notes": null,
       "id": 1780699556483,
       "category": "drink",
-      "lastOpened": 1792462662951
+      "lastOpened": 1796005982103
     },
     {
       "name": "Al Pastor",
@@ -4761,9 +4761,7 @@
       "category": "food"
     }
   ],
-  "planned": [
-    1791739429347
-  ],
+  "planned": [],
   "checkedItems": {
     "ing_aleppopepperflakes": false,
     "ing_chickpeas": false,
@@ -4840,5 +4838,5 @@
     "ing_radishes": false,
     "ing_pocketstylepitas6inch": false
   },
-  "exportedAt": "2026-11-16T01:04:59.902Z"
+  "exportedAt": "2026-11-30T02:33:17.434Z"
 }
