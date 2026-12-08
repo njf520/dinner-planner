@@ -4777,7 +4777,7 @@
     "ing_mediumonions": true,
     "ing_lemonjuice": true,
     "ing_bonelessskinlesschickenthighs": true,
-    "ing_tomatopaste": false,
+    "ing_tomatopaste": true,
     "ing_driedoregano": false,
     "ing_allpurposeflour": false,
     "ing_drywhitewine": false,
@@ -4840,5 +4840,5 @@
     "ing_radishes": false,
     "ing_pocketstylepitas6inch": false
   },
-  "exportedAt": "2026-12-08T01:43:46.972Z"
+  "exportedAt": "2026-12-08T01:51:28.961Z"
 }
