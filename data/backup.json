@@ -4761,7 +4761,9 @@
       "category": "food"
     }
   ],
-  "planned": [],
+  "planned": [
+    1781473127040
+  ],
   "checkedItems": {
     "ing_aleppopepperflakes": false,
     "ing_chickpeas": false,
@@ -4772,10 +4774,10 @@
     "ing_koshersalt": false,
     "ing_smokedpaprika": false,
     "ing_carrots": true,
-    "ing_mediumonions": true,
+    "ing_mediumonions": false,
     "ing_lemonjuice": false,
     "ing_bonelessskinlesschickenthighs": true,
-    "ing_tomatopaste": true,
+    "ing_tomatopaste": false,
     "ing_driedoregano": false,
     "ing_allpurposeflour": false,
     "ing_drywhitewine": false,
@@ -4801,14 +4803,14 @@
     "ing_pocketstylepitas6inch": true
   },
   "haveItems": {
-    "ing_aleppopepperflakes": true,
+    "ing_aleppopepperflakes": false,
     "ing_chickpeas": false,
-    "ing_garliccloves": true,
+    "ing_garliccloves": false,
     "ing_groundblackpepper": true,
     "ing_extravirginoliveoil": true,
-    "ing_groundcumin": true,
+    "ing_groundcumin": false,
     "ing_koshersalt": true,
-    "ing_smokedpaprika": true,
+    "ing_smokedpaprika": false,
     "ing_carrots": false,
     "ing_mediumonions": false,
     "ing_lemonjuice": false,
@@ -4838,5 +4840,5 @@
     "ing_radishes": false,
     "ing_pocketstylepitas6inch": false
   },
-  "exportedAt": "2026-12-08T00:42:30.007Z"
+  "exportedAt": "2026-12-08T00:54:10.398Z"
 }
