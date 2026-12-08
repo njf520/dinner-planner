@@ -4766,15 +4766,15 @@
   ],
   "checkedItems": {
     "ing_aleppopepperflakes": false,
-    "ing_chickpeas": false,
+    "ing_chickpeas": true,
     "ing_garliccloves": true,
     "ing_groundblackpepper": false,
     "ing_extravirginoliveoil": false,
-    "ing_groundcumin": false,
+    "ing_groundcumin": true,
     "ing_koshersalt": false,
     "ing_smokedpaprika": false,
     "ing_carrots": true,
-    "ing_mediumonions": false,
+    "ing_mediumonions": true,
     "ing_lemonjuice": true,
     "ing_bonelessskinlesschickenthighs": true,
     "ing_tomatopaste": false,
@@ -4840,5 +4840,5 @@
     "ing_radishes": false,
     "ing_pocketstylepitas6inch": false
   },
-  "exportedAt": "2026-12-08T01:40:46.297Z"
+  "exportedAt": "2026-12-08T01:43:46.972Z"
 }
