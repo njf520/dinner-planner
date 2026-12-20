@@ -1,6 +1,97 @@
 {
   "recipes": [
     {
+      "name": "Garlic Braised Short Ribs with Red Wine",
+      "servings": 6,
+      "source": "https://cooking.nytimes.com/recipes/1019034-garlic-braised-short-ribs-with-red-wine",
+      "emoji": "🥩",
+      "time": "4 hrs",
+      "difficulty": "medium",
+      "category": "food",
+      "tags": [
+        "braised",
+        "beef",
+        "short ribs",
+        "winter"
+      ],
+      "ingredients": [
+        {
+          "name": "bone-in short ribs",
+          "amount": "5 lb",
+          "unit": "lb",
+          "notes": "at least 1½ inches thick"
+        },
+        {
+          "name": "kosher salt",
+          "amount": "2 tsp",
+          "unit": "tsp",
+          "notes": "plus more to taste"
+        },
+        {
+          "name": "black pepper",
+          "amount": "1 tsp",
+          "unit": "tsp",
+          "notes": "freshly ground, plus more to taste"
+        },
+        {
+          "name": "neutral oil",
+          "amount": "2 tbsp",
+          "unit": "tbsp",
+          "notes": "such as vegetable or canola"
+        },
+        {
+          "name": "garlic",
+          "amount": "1 head",
+          "unit": "head",
+          "notes": "halved crosswise to expose the cloves"
+        },
+        {
+          "name": "small onion",
+          "amount": "1",
+          "unit": "whole",
+          "notes": "halved through the root"
+        },
+        {
+          "name": "tomato paste",
+          "amount": "3 tbsp",
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "name": "dry red wine",
+          "amount": "1 bottle",
+          "unit": "bottle",
+          "notes": "750ml; such as Cabernet Sauvignon or Côtes du Rhône"
+        },
+        {
+          "name": "beef broth",
+          "amount": "2 cups",
+          "unit": "cups",
+          "notes": "or chicken broth"
+        },
+        {
+          "name": "fresh thyme",
+          "amount": "4",
+          "unit": "sprigs",
+          "notes": null
+        },
+        {
+          "name": "fresh rosemary",
+          "amount": "1",
+          "unit": "sprig",
+          "notes": null
+        },
+        {
+          "name": "bay leaves",
+          "amount": "2",
+          "unit": "whole",
+          "notes": null
+        }
+      ],
+      "notes": null,
+      "id": 1797785843216
+    },
+    {
       "name": "Romaine, Arugula, and Mint Fattoush Salad",
       "servings": 6,
       "source": null,
@@ -4840,5 +4931,5 @@
     "ing_radishes": false,
     "ing_pocketstylepitas6inch": false
   },
-  "exportedAt": "2026-12-20T16:57:08.865Z"
+  "exportedAt": "2026-12-20T16:57:37.519Z"
 }
