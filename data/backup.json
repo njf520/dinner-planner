@@ -47,8 +47,8 @@
         },
         {
           "name": "small onion",
-          "amount": "1",
-          "unit": "whole",
+          "amount": "1 whole",
+          "unit": "",
           "notes": "halved through the root"
         },
         {
@@ -71,25 +71,26 @@
         },
         {
           "name": "fresh thyme",
-          "amount": "4",
-          "unit": "sprigs",
+          "amount": "4 sprigs",
+          "unit": "",
           "notes": null
         },
         {
           "name": "fresh rosemary",
-          "amount": "1",
-          "unit": "sprig",
+          "amount": "1 sprig",
+          "unit": "",
           "notes": null
         },
         {
           "name": "bay leaves",
-          "amount": "2",
-          "unit": "whole",
+          "amount": "2 whole",
+          "unit": "",
           "notes": null
         }
       ],
       "notes": null,
-      "id": 1797785843216
+      "id": 1797785843216,
+      "lastOpened": 1797789452472
     },
     {
       "name": "Romaine, Arugula, and Mint Fattoush Salad",
@@ -4853,7 +4854,7 @@
     }
   ],
   "planned": [
-    1781473127040
+    1797785843216
   ],
   "checkedItems": {
     "ing_aleppopepperflakes": false,
@@ -4868,7 +4869,7 @@
     "ing_mediumonions": true,
     "ing_lemonjuice": true,
     "ing_bonelessskinlesschickenthighs": true,
-    "ing_tomatopaste": true,
+    "ing_tomatopaste": false,
     "ing_driedoregano": false,
     "ing_allpurposeflour": false,
     "ing_drywhitewine": false,
@@ -4891,7 +4892,11 @@
     "ing_redbellpepper": true,
     "ing_romainelettucehearts": true,
     "ing_radishes": true,
-    "ing_pocketstylepitas6inch": true
+    "ing_pocketstylepitas6inch": true,
+    "ing_bayleaves": false,
+    "ing_neutraloil": false,
+    "ing_freshrosemary": false,
+    "ing_blackpepper": false
   },
   "haveItems": {
     "ing_aleppopepperflakes": true,
@@ -4929,7 +4934,11 @@
     "ing_redbellpepper": false,
     "ing_romainelettucehearts": false,
     "ing_radishes": false,
-    "ing_pocketstylepitas6inch": false
+    "ing_pocketstylepitas6inch": false,
+    "ing_bayleaves": true,
+    "ing_neutraloil": true,
+    "ing_freshrosemary": true,
+    "ing_blackpepper": true
   },
-  "exportedAt": "2026-12-20T16:57:37.519Z"
+  "exportedAt": "2026-12-20T17:57:35.071Z"
 }
