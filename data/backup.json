@@ -1,6 +1,160 @@
 {
   "recipes": [
     {
+      "name": "Italian Sausage Lasagna",
+      "servings": null,
+      "source": null,
+      "emoji": "🫙",
+      "time": "90 min",
+      "difficulty": "medium",
+      "category": "food",
+      "tags": [
+        "italian",
+        "pasta",
+        "comfort food",
+        "baked"
+      ],
+      "ingredients": [
+        {
+          "name": "green bell pepper",
+          "amount": "1",
+          "unit": "whole",
+          "notes": "diced"
+        },
+        {
+          "name": "yellow onion",
+          "amount": "¾",
+          "unit": "whole",
+          "notes": "diced"
+        },
+        {
+          "name": "garlic",
+          "amount": "3 cloves",
+          "unit": "cloves",
+          "notes": "minced"
+        },
+        {
+          "name": "extra virgin olive oil",
+          "amount": "a little",
+          "unit": "drizzle",
+          "notes": "for sautéing"
+        },
+        {
+          "name": "mild Italian sausage",
+          "amount": "3",
+          "unit": "links",
+          "notes": "removed from casings"
+        },
+        {
+          "name": "hot Italian sausage",
+          "amount": "3",
+          "unit": "links",
+          "notes": "removed from casings"
+        },
+        {
+          "name": "rosemary",
+          "amount": "some",
+          "unit": "to taste",
+          "notes": "dried"
+        },
+        {
+          "name": "oregano",
+          "amount": "some",
+          "unit": "to taste",
+          "notes": "dried"
+        },
+        {
+          "name": "Italian seasoning",
+          "amount": "some",
+          "unit": "to taste",
+          "notes": null
+        },
+        {
+          "name": "thyme",
+          "amount": "some",
+          "unit": "to taste",
+          "notes": "dried"
+        },
+        {
+          "name": "fire roasted diced tomatoes",
+          "amount": "14.5 oz",
+          "unit": "oz",
+          "notes": "canned, with juice"
+        },
+        {
+          "name": "tomato sauce",
+          "amount": "24 oz",
+          "unit": "oz",
+          "notes": "jarred"
+        },
+        {
+          "name": "tomato sauce",
+          "amount": "14 oz",
+          "unit": "oz",
+          "notes": "jarred, second smaller jar"
+        },
+        {
+          "name": "red wine",
+          "amount": "⅓ cup",
+          "unit": "cup",
+          "notes": "plus a splash more for the baking dish"
+        },
+        {
+          "name": "whole milk ricotta",
+          "amount": "32 oz",
+          "unit": "oz",
+          "notes": null
+        },
+        {
+          "name": "whole milk mozzarella",
+          "amount": "1 block",
+          "unit": "block",
+          "notes": "3x3x¾ inch block, grated; plus extra slices for topping"
+        },
+        {
+          "name": "egg",
+          "amount": "1",
+          "unit": "whole",
+          "notes": "for cheese mixture"
+        },
+        {
+          "name": "parmesan cheese",
+          "amount": "4 oz",
+          "unit": "oz",
+          "notes": "grated"
+        },
+        {
+          "name": "salt",
+          "amount": "1 tsp",
+          "unit": "tsp",
+          "notes": "for cheese mixture"
+        },
+        {
+          "name": "large white mushrooms",
+          "amount": "15",
+          "unit": "whole",
+          "notes": "sliced, gnarly bits removed, added to sauce"
+        },
+        {
+          "name": "lasagna noodles",
+          "amount": "1 box",
+          "unit": "box",
+          "notes": "cooked; layered as 'noods'"
+        },
+        {
+          "name": "tomato slices",
+          "amount": "a few",
+          "unit": "slices",
+          "notes": "for decoration on top"
+        }
+      ],
+      "notes": null,
+      "id": 1798227457533,
+      "imageBackupUrls": [
+        "https://raw.githubusercontent.com/njf520/dinner-planner/main/images/1798227457533-0.jpg"
+      ]
+    },
+    {
       "name": "Garlic Braised Short Ribs with Red Wine",
       "servings": 6,
       "source": "https://cooking.nytimes.com/recipes/1019034-garlic-braised-short-ribs-with-red-wine",
@@ -4940,5 +5094,5 @@
     "ing_freshrosemary": true,
     "ing_blackpepper": true
   },
-  "exportedAt": "2026-12-25T19:37:25.650Z"
+  "exportedAt": "2026-12-25T19:37:51.815Z"
 }
