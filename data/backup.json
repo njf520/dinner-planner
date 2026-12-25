@@ -17,14 +17,14 @@
       "ingredients": [
         {
           "name": "green bell pepper",
-          "amount": "1",
-          "unit": "whole",
+          "amount": "1 whole",
+          "unit": "",
           "notes": "diced"
         },
         {
           "name": "yellow onion",
-          "amount": "¾",
-          "unit": "whole",
+          "amount": "¾ whole",
+          "unit": "",
           "notes": "diced"
         },
         {
@@ -35,44 +35,44 @@
         },
         {
           "name": "extra virgin olive oil",
-          "amount": "a little",
-          "unit": "drizzle",
+          "amount": "a little drizzle",
+          "unit": "",
           "notes": "for sautéing"
         },
         {
           "name": "mild Italian sausage",
-          "amount": "3",
-          "unit": "links",
+          "amount": "3 links",
+          "unit": "",
           "notes": "removed from casings"
         },
         {
           "name": "hot Italian sausage",
-          "amount": "3",
-          "unit": "links",
+          "amount": "3 links",
+          "unit": "",
           "notes": "removed from casings"
         },
         {
           "name": "rosemary",
-          "amount": "some",
-          "unit": "to taste",
+          "amount": "some to taste",
+          "unit": "",
           "notes": "dried"
         },
         {
           "name": "oregano",
-          "amount": "some",
-          "unit": "to taste",
+          "amount": "some to taste",
+          "unit": "",
           "notes": "dried"
         },
         {
           "name": "Italian seasoning",
-          "amount": "some",
-          "unit": "to taste",
+          "amount": "some to taste",
+          "unit": "",
           "notes": null
         },
         {
           "name": "thyme",
-          "amount": "some",
-          "unit": "to taste",
+          "amount": "some to taste",
+          "unit": "",
           "notes": "dried"
         },
         {
@@ -113,8 +113,8 @@
         },
         {
           "name": "egg",
-          "amount": "1",
-          "unit": "whole",
+          "amount": "1 whole",
+          "unit": "",
           "notes": "for cheese mixture"
         },
         {
@@ -131,8 +131,8 @@
         },
         {
           "name": "large white mushrooms",
-          "amount": "15",
-          "unit": "whole",
+          "amount": "15 whole",
+          "unit": "",
           "notes": "sliced, gnarly bits removed, added to sauce"
         },
         {
@@ -143,8 +143,8 @@
         },
         {
           "name": "tomato slices",
-          "amount": "a few",
-          "unit": "slices",
+          "amount": "a few slices",
+          "unit": "",
           "notes": "for decoration on top"
         }
       ],
@@ -5035,5 +5035,5 @@
     "ing_italianseasoning": true,
     "ing_salt": true
   },
-  "exportedAt": "2026-12-25T19:39:41.534Z"
+  "exportedAt": "2026-12-25T20:13:53.320Z"
 }
