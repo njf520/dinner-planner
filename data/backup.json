@@ -5008,8 +5008,32 @@
       "category": "food"
     }
   ],
-  "planned": [],
-  "checkedItems": {},
-  "haveItems": {},
-  "exportedAt": "2026-12-25T19:38:19.745Z"
+  "planned": [
+    1798227457533
+  ],
+  "checkedItems": {
+    "ing_oregano": false,
+    "ing_redwine": false,
+    "ing_rosemary": false,
+    "ing_thyme": false,
+    "ing_garlic": false,
+    "ing_largewhitemushrooms": false,
+    "ing_extravirginoliveoil": false,
+    "ing_egg": false,
+    "ing_italianseasoning": false,
+    "ing_salt": false
+  },
+  "haveItems": {
+    "ing_oregano": true,
+    "ing_redwine": true,
+    "ing_rosemary": true,
+    "ing_thyme": true,
+    "ing_garlic": true,
+    "ing_largewhitemushrooms": true,
+    "ing_extravirginoliveoil": true,
+    "ing_egg": true,
+    "ing_italianseasoning": true,
+    "ing_salt": true
+  },
+  "exportedAt": "2026-12-25T19:39:41.534Z"
 }
