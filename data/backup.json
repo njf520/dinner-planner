@@ -1122,7 +1122,7 @@
       ],
       "notes": null,
       "id": 1783210296779,
-      "lastOpened": 1792713292092
+      "lastOpened": 1798506647074
     },
     {
       "name": "Charred Chicken Thighs with Dill Greek Yogurt Sauce",
@@ -5021,7 +5021,17 @@
     "ing_extravirginoliveoil": false,
     "ing_egg": false,
     "ing_italianseasoning": false,
-    "ing_salt": false
+    "ing_salt": false,
+    "ing_parmesancheese": true,
+    "ing_wholemilkmozzarella": true,
+    "ing_wholemilkricotta": true,
+    "ing_fireroasteddicedtomatoes": true,
+    "ing_tomatosauce": true,
+    "ing_lasagnanoodles": true,
+    "ing_hotitaliansausage": true,
+    "ing_milditaliansausage": true,
+    "ing_yellowonion": true,
+    "ing_greenbellpepper": true
   },
   "haveItems": {
     "ing_oregano": true,
@@ -5033,7 +5043,17 @@
     "ing_extravirginoliveoil": true,
     "ing_egg": true,
     "ing_italianseasoning": true,
-    "ing_salt": true
+    "ing_salt": true,
+    "ing_parmesancheese": false,
+    "ing_wholemilkmozzarella": false,
+    "ing_wholemilkricotta": false,
+    "ing_fireroasteddicedtomatoes": false,
+    "ing_tomatosauce": false,
+    "ing_lasagnanoodles": false,
+    "ing_hotitaliansausage": false,
+    "ing_milditaliansausage": false,
+    "ing_yellowonion": false,
+    "ing_greenbellpepper": false
   },
-  "exportedAt": "2026-12-25T20:13:53.320Z"
+  "exportedAt": "2026-12-29T01:10:51.734Z"
 }
